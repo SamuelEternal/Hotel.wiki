@@ -11,7 +11,7 @@ A classe Cliente representa um cliente do Sistema de Reservas de Hotel. Ela arma
 
 ## Construtor:
 
-- Cliente(String nomeCliente, String password): Cria um objeto Cliente com nome e senha especificados.
++ Cliente(String nomeCliente, String password): Cria um objeto Cliente com nome e senha especificados.
  * Parâmetros:
 nomeCliente (String): Nome do cliente.
 password (String): Senha do cliente.
