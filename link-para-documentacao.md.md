@@ -14,7 +14,7 @@ O sistema é organizado em três camadas distintas, cada uma com um papel espec�
 - A classe `Main` também funciona como a camada de lógica de aplicação.
 - Coordena a execução do programa e gerencia a lógica de alto nível.
 - Controla o fluxo do programa, chamando métodos em resposta às escolhas do usuário.
-- Lida com a criação e gerenciamento de objetos Cliente, Quarto e suas interações.
+- Lida com a criação e gerenciamento de objetos `Cliente`, `Quarto` e suas interações.
 - Gerencia as exceções lançadas durante a execução e as trata apropriadamente.
 
 ### Camada de Modelo de Dados:
