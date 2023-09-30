@@ -22,6 +22,7 @@ try {
     System.out.println(e.getMessage());
     // Trate a exceção aqui, se necessário
 }
+```
 # **Classe QuartoReservadoException**
 
 ## ***Descrição:***
