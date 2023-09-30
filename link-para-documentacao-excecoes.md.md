@@ -36,6 +36,20 @@ A classe `QuartoReservadoException` é uma exceção personalizada lançada quan
     - Retorno: Nenhum.
 ## ***Exemplo de Uso:***
 
+```java
+public void reservarQuarto(Quarto quarto, String nomeCliente) {
+    try {
+        if (quarto.getStatus()) {
+            throw new QuartoReservadoException("O quarto " + quarto.getNumero() + " já está reservado por outro cliente.");
+        }
+
+        // Realize a reserva do quarto
+    } catch (QuartoReservadoException e) {
+        System.out.println(e.getMessage());
+        // Trate a exceção aqui, se necessário
+    }
+}
+```
 # **Classe SenhaIncorretaException**
 
 ## ***Descrição:***
