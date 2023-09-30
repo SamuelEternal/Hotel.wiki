@@ -10,6 +10,18 @@ A classe `QuartoOcupadoException` é uma exceção personalizada lançada quando
         - `mensagem` (String): Mensagem de erro que descreve a exceção.
     - Retorno: Nenhum.
 
+## ***Exemplo de Uso***
+```java
+try {
+    if (quarto.getStatus()) {
+        throw new QuartoOcupadoException("O quarto já está ocupado.");
+    }
+
+    // Realize a reserva do quarto
+} catch (QuartoOcupadoException e) {
+    System.out.println(e.getMessage());
+    // Trate a exceção aqui, se necessário
+}
 # **Classe QuartoReservadoException**
 
 ## ***Descrição:***
@@ -21,6 +33,7 @@ A classe `QuartoReservadoException` é uma exceção personalizada lançada quan
     - Parâmetros:
         - `mensagem` (String): Mensagem de erro que descreve a exceção.
     - Retorno: Nenhum.
+## ***Exemplo de Uso:***
 
 # **Classe SenhaIncorretaException**
 
