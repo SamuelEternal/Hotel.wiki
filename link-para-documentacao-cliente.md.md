@@ -73,7 +73,7 @@ A classe Cliente representa um cliente do Sistema de Reservas de Hotel. Ela arma
 2. Utilize os métodos para acessar e modificar as informações do cliente, bem como para realizar reservas de quartos.
 
 ## Exemplo de uso:
-''''
+´´´
 Cliente cliente = new Cliente("NomeDoCliente", "Senha123");
 cliente.reservarQuarto(quarto, cliente.getNome(), cliente.getPassword(), "Quarto Comum");
-''''
+´´´
