@@ -23,7 +23,7 @@ try {
     // Trate a exceção aqui, se necessário
 }
 ``` 
----
+
 # **Classe QuartoReservadoException**
 
 ## ***Descrição:***
