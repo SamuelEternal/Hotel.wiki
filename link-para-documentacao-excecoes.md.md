@@ -52,6 +52,8 @@ public void reservarQuarto(Quarto quarto, String nomeCliente) {
     }
 }
 ```
+---
+
 # **Classe SenhaIncorretaException**
 
 ## ***Descrição:***
