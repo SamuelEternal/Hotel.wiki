@@ -1,18 +1,40 @@
-Classe Main
-A classe Main é a classe principal do sistema e controla o fluxo principal do programa.
+3Classe Main
 
-Descrição
-Esta classe é responsável por iniciar o sistema e gerenciar as ações do usuário, como fazer login, fazer cadastro, ver quartos disponíveis e fazer checkout.
+Descrição:
+A classe Main é a classe principal do Sistema de Reservas de Hotel. Ela gerencia o fluxo principal do programa, incluindo opções de login, cadastro, reserva de quartos e checkout.
 
-Métodos Principais
-main(String[] args)
-Este é o método principal que inicia o programa.
+3Atributos:
 
-Parâmetros:
-args: Argumentos da linha de comando (não utilizado).
-iniciar()
-Inicia o sistema e exibe o menu principal para o usuário.
+clientes (List<Cliente>): Armazena a lista de clientes registrados no sistema.
+clienteLogado (Cliente): Mantém o cliente atualmente logado no sistema.
+scanner (Scanner): Utilizado para entrada de dados do usuário.
+quartoComum (QuartoComum): Representa um quarto comum disponível.
+quartoPremium (QuartoPremium): Representa um quarto premium disponível.
+#Métodos:
 
-Uso
-Execute o programa.
-Escolha a opção desejada no menu principal.
+main(String[] args): Método principal que inicia o programa.
+
+Parâmetros: args (String[]): Argumentos da linha de comando (não utilizado).
+Retorno: Nenhum.
+iniciar(): Inicia o sistema e exibe o menu principal para o usuário.
+
+fazerLogin(): Realiza o processo de login para o cliente.
+
+fazerCadastro(): Permite que um novo cliente seja cadastrado no sistema.
+
+menuPrincipal(): Exibe o menu principal com opções disponíveis para o cliente logado.
+
+verQuartosDisponiveis(QuartoComum quartoComum, QuartoPremium quartoPremium): Mostra os quartos disponíveis para reserva.
+
+verificarSenha(): Permite que o cliente verifique se a senha inserida está correta.
+
+fazerCheckout(): Realiza o checkout para o cliente logado, liberando o quarto.
+
+encontrarClientePorNome(String nomeUsuario): Procura um cliente na lista pelo nome de usuário.
+
+nomeUsuarioExistente(String nomeUsuario): Verifica se um nome de usuário já existe na lista de clientes.
+
+#Uso:
+
+Execute o programa Java.
+Siga as instruções exibidas no console para fazer login, cadastrar-se ou realizar outras operações.
