@@ -19,7 +19,7 @@ O sistema é organizado em três camadas distintas, cada uma com um papel espec�
 
 ### Camada de Modelo de Dados:
 
-- As classes Cliente, Quarto, QuartoComum, QuartoPremium e exceções personalizadas (como QuartoOcupadoException, QuartoReservadoException e SenhaIncorretaException) fazem parte desta camada.
+-As classes `Cliente`, `Quarto`, `QuartoComum`, `QuartoPremium`, e exceções personalizadas (como `QuartoOcupadoException`, `QuartoReservadoException`, e `SenhaIncorretaException`) fazem parte desta camada.
 - As classes de modelo de dados representam as entidades do sistema, seus atributos e comportamentos.
 - As exceções personalizadas são usadas para lidar com casos excepcionais durante a execução.
 - Fornece estruturas para armazenar dados de clientes e quartos, bem como métodos para interações específicas, como reservar quartos e fazer login.
