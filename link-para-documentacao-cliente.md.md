@@ -30,7 +30,7 @@ A classe Cliente representa um cliente do Sistema de Reservas de Hotel. Ela arma
 
 - getNome(): Retorna o nome do cliente.
    * Parâmetros: Nenhum.
-     - Retorno: String.
+   * Retorno: String.
 
 - setNome(String nomeNovo): Define um novo nome para o cliente.
 
@@ -69,5 +69,11 @@ A classe Cliente representa um cliente do Sistema de Reservas de Hotel. Ela arma
 
 ## Uso:
 
-Crie uma instância da classe Cliente para cada cliente no sistema.
-Utilize os métodos para acessar e modificar as informações do cliente, bem como para realizar reservas de quartos.
+1. Crie uma instância da classe Cliente para cada cliente no sistema.
+2. Utilize os métodos para acessar e modificar as informações do cliente, bem como para realizar reservas de quartos.
+
+## Exemplo de uso:
+'''
+Cliente cliente = new Cliente("NomeDoCliente", "Senha123");
+cliente.reservarQuarto(quarto, cliente.getNome(), cliente.getPassword(), "Quarto Comum");
+'''
