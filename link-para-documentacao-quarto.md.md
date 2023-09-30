@@ -3,14 +3,14 @@
 ***Descrição:***
 A classe `Quarto` representa um quarto de hotel no Sistema de Reservas de Hotel. Ela armazena informações sobre o número do quarto, status de ocupação, preço da diária e comodidades.
 
-***Atributos:***
+## ***Atributos:***
 - `numQuarto` (int): Número do quarto.
 - `statusQuarto` (boolean): Indica se o quarto está ocupado (true) ou livre (false).
 - `nomeReserva` (String): Nome do cliente que reservou o quarto (vazio se não estiver reservado).
 - `precoDiaria` (double): Preço da diária do quarto.
 - `comodidades` (String): Descrição das comodidades do quarto.
 
-***Construtor:***
+## ***Construtor:***
 
 - `Quarto(int numQuarto, double precoDiaria, String comodidades)`: Cria um objeto Quarto com número, preço e comodidades especificados.
     - Parâmetros:
@@ -19,7 +19,7 @@ A classe `Quarto` representa um quarto de hotel no Sistema de Reservas de Hotel.
         - `comodidades` (String): Comodidades do quarto.
     - Retorno: Nenhum.
 
-***Métodos:***
+## ***Métodos:***
 
 - `getNumero()`: Retorna o número do quarto.
     - Parâmetros: Nenhum.
@@ -46,12 +46,12 @@ A classe `Quarto` representa um quarto de hotel no Sistema de Reservas de Hotel.
     - Parâmetros: Nenhum.
     - Retorno: Nenhum.
 
-***Uso:***
+## ***Uso:***
 1. Crie uma instância da classe `Quarto` para cada quarto disponível no hotel.
 2. Utilize os métodos para acessar informações sobre o quarto, como número, status e comodidades.
 3. Realize reservas e checkouts de quartos usando os métodos apropriados.
 
-***Exemplo de Uso:***
+## ***Exemplo de Uso:***
 
 ```java
 Quarto quarto = new Quarto(101, 150.0, "Wi-Fi, TV, Banheiro");
