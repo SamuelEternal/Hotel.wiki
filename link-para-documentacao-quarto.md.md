@@ -1,4 +1,4 @@
-**Classe Quarto**
+# **Classe Quarto**
 
 ***Descrição:***
 A classe `Quarto` representa um quarto de hotel no Sistema de Reservas de Hotel. Ela armazena informações sobre o número do quarto, status de ocupação, preço da diária e comodidades.
