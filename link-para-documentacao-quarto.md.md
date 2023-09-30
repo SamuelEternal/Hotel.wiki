@@ -59,4 +59,3 @@ quarto.reservado("NomeDoCliente");
 quarto.checkout();
 ```
 
-Esta documentação serve como referência para a classe `Quarto` e pode ser adaptada e expandida de acordo com as necessidades do seu projeto.
