@@ -71,6 +71,3 @@ Contribuições para a documentação são bem-vindas! Se você identificar erro
 
 Esta documentação é uma visão geral do sistema. Para obter detalhes completos, consulte os links para as documentações individuais das classes e exceções.
 
-**Nota**: Substitua os links acima pelos links reais para os arquivos e documentações relevantes do seu projeto.
-
-Dessa forma, você pode criar uma documentação de estilo wiki que fornece uma visão geral do seu sistema e links para informações mais detalhadas sobre classes específicas, métodos e exceções. Certifique-se de personalizar a documentação de acordo com o seu código e as necessidades do seu projeto.
