@@ -12,9 +12,9 @@ A classe Main é a classe principal do Sistema de Reservas de Hotel. Ela gerenci
 - quartoPremium (QuartoPremium): Representa um quarto premium disponível.
 # Métodos:
 
-main(String[] args): Método principal que inicia o programa.
+- main(String[] args): Método principal que inicia o programa.
 
-Parâmetros: args (String[]): Argumentos da linha de comando (não utilizado).
+- [Parâmetros: args (String[]): Argumentos da linha de comando (não utilizado).]
 Retorno: Nenhum.
 iniciar(): Inicia o sistema e exibe o menu principal para o usuário.
 
