@@ -14,25 +14,26 @@ A classe Main é a classe principal do Sistema de Reservas de Hotel. Ela gerenci
 
 - main(String[] args): Método principal que inicia o programa.
 
--- Parâmetros: args (String[]): Argumentos da linha de comando (não utilizado).
-Retorno: Nenhum.
-iniciar(): Inicia o sistema e exibe o menu principal para o usuário.
+- Parâmetros: args (String[]): Argumentos da linha de comando (não utilizado).
+- Retorno: Nenhum.
 
-fazerLogin(): Realiza o processo de login para o cliente.
+- iniciar(): Inicia o sistema e exibe o menu principal para o usuário.
 
-fazerCadastro(): Permite que um novo cliente seja cadastrado no sistema.
+- fazerLogin(): Realiza o processo de login para o cliente.
 
-menuPrincipal(): Exibe o menu principal com opções disponíveis para o cliente logado.
+- fazerCadastro(): Permite que um novo cliente seja cadastrado no sistema.
 
-verQuartosDisponiveis(QuartoComum quartoComum, QuartoPremium quartoPremium): Mostra os quartos disponíveis para reserva.
+- menuPrincipal(): Exibe o menu principal com opções disponíveis para o cliente logado.
 
-verificarSenha(): Permite que o cliente verifique se a senha inserida está correta.
+- verQuartosDisponiveis(QuartoComum quartoComum, QuartoPremium quartoPremium): Mostra os quartos disponíveis para reserva.
 
-fazerCheckout(): Realiza o checkout para o cliente logado, liberando o quarto.
+- verificarSenha(): Permite que o cliente verifique se a senha inserida está correta.
 
-encontrarClientePorNome(String nomeUsuario): Procura um cliente na lista pelo nome de usuário.
+- fazerCheckout(): Realiza o checkout para o cliente logado, liberando o quarto.
 
-nomeUsuarioExistente(String nomeUsuario): Verifica se um nome de usuário já existe na lista de clientes.
+- encontrarClientePorNome(String nomeUsuario): Procura um cliente na lista pelo nome de usuário.
+
+- nomeUsuarioExistente(String nomeUsuario): Verifica se um nome de usuário já existe na lista de clientes.
 
 # Uso:
 
