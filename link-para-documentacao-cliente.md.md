@@ -27,11 +27,11 @@ A classe Cliente representa um cliente do Sistema de Reservas de Hotel. Ela arma
       - password (String): Senha do cliente.
       - tipoQuarto (String): Tipo de quarto a ser reservado (ex.: "Quarto Comum").
    * Retorno: Nenhum.
-getNome(): Retorna o nome do cliente.
+- getNome(): Retorna o nome do cliente.
 
-Parâmetros: Nenhum.
-Retorno: String.
-setNome(String nomeNovo): Define um novo nome para o cliente.
+  - Parâmetros: Nenhum.
+    - Retorno: String.
+    - setNome(String nomeNovo): Define um novo nome para o cliente.
 
 Parâmetros:
 nomeNovo (String): Novo nome do cliente.
