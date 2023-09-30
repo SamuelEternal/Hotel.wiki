@@ -41,7 +41,7 @@ A classe Cliente representa um cliente do Sistema de Reservas de Hotel. Ela arma
 - getPassword(): Retorna a senha do cliente.
 
   * Parâmetros: Nenhum.
-    - Retorno: String.
+  * Retorno: String.
 
 - setPassword(String senhaNova): Define uma nova senha para o cliente.
 
