@@ -21,7 +21,7 @@ O Sistema de Reservas de Hotel é uma aplicação Java que permite aos clientes 
 
 O sistema é composto por diversas classes que desempenham papéis específicos. Aqui está uma visão geral da arquitetura:
 
-![Arquitetura do Sistema](link-para-imagem-da-arquitetura.png)
+- [Arquitetura do Sistema](link-para-imagem-da-arquitetura.png)
 
 ## Classe Main
 
