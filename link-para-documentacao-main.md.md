@@ -1,7 +1,7 @@
 # Classe Main
 
 Descrição:
-A classe Main é a classe principal do Sistema de Reservas de Hotel. Ela gerencia o fluxo principal do programa, incluindo opções de login, cadastro, reserva de quartos e checkout.
+A classe `Main` é a classe principal do Sistema de Reservas de Hotel. Ela gerencia o fluxo principal do programa, incluindo opções de login, cadastro, reserva de quartos e checkout.
 
 # Atributos:
 
