@@ -6,10 +6,10 @@ A classe Main é a classe principal do Sistema de Reservas de Hotel. Ela gerenci
 # Atributos:
 
 - clientes (List<Cliente>): Armazena a lista de clientes registrados no sistema.
-clienteLogado (Cliente): Mantém o cliente atualmente logado no sistema.
-scanner (Scanner): Utilizado para entrada de dados do usuário.
-quartoComum (QuartoComum): Representa um quarto comum disponível.
-quartoPremium (QuartoPremium): Representa um quarto premium disponível.
+- clienteLogado (Cliente): Mantém o cliente atualmente logado no sistema.
+- scanner (Scanner): Utilizado para entrada de dados do usuário.
+- quartoComum (QuartoComum): Representa um quarto comum disponível.
+- quartoPremium (QuartoPremium): Representa um quarto premium disponível.
 # Métodos:
 
 main(String[] args): Método principal que inicia o programa.
